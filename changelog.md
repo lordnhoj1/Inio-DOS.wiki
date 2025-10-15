@@ -1,0 +1,6 @@
+# v1.15b changelog
+* changed how cli works
+* added some backend stuff for .rsm and .hdql languages (more to come)
+* i believe filesize is new
+* added changelog
+* redid how rmfile and editfile checks for .sys
