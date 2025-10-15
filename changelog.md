@@ -1,3 +1,6 @@
+# v1.16b changelog
+* added pacman rfdinstall command
+
 # v1.15b changelog
 * changed how cli works
 * added some backend stuff for .rsm and .hdql languages (more to come)
