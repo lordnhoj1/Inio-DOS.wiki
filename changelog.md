@@ -1,3 +1,6 @@
+# v1.21 changelog
+* added backend stuff
+
 # v1.2 changelog
 * added url install
 * seperated err print from root into a new command
