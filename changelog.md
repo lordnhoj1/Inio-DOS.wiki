@@ -1,3 +1,7 @@
+# v1.2 changelog
+* added url install
+* seperated err print from root into a new command
+
 # v1.16b changelog
 * added pacman rfdinstall command
 
