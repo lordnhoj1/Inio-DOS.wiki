@@ -10,6 +10,8 @@
 * basic graphical interface (as a program)
 * some programs you can download
 * system repair utilities (as needed)
+* disk partitioning (i just failed at making this ill do it later)
+* more stuff on the pacman ref
 
 # things ive finished on this roadmap (this is for keeping my morale up)
 * .sys files protected instead of just filememory
