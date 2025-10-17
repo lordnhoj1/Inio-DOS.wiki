@@ -1,3 +1,6 @@
+# v1.2.2 changelog
+* added rfdlist command
+
 # v1.21 changelog
 * added backend stuff
 
