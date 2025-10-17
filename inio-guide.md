@@ -9,8 +9,8 @@ copy and paste the code from maincli into your microchip. turn it on and it shou
 
 ## commands
 commands should be located in the commands documentation area linked below. if you want to view the changelog or roadmap they are also linked below.
-[command docu](https://github.com/lordnhoj1/Inio-Home-DOS/wiki/command-documentation)
-[changelog](https://github.com/lordnhoj1/Inio-Home-DOS/wiki/changelog
-[roadmap](https://github.com/lordnhoj1/Inio-Home-DOS/wiki/roadmap)
+* [commands docu](https://github.com/lordnhoj1/Inio-Home-DOS/wiki/command-documentation)
+* [changelog](https://github.com/lordnhoj1/Inio-Home-DOS/wiki/changelog)
+* [roadmap](https://github.com/lordnhoj1/Inio-Home-DOS/wiki/roadmap)
 
 .rsm, .hdql, and .min will be available soon along with their documentation
