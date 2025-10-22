@@ -27,6 +27,9 @@ logs the user into the root account. you can just type su to exit it. the root p
 ## debug
 enables a debug mode intended for inio devs. displays all errors in the command prompt.
 
+## fontsize (font size)
+sets font size to the number given in font size
+
 # file suite
 this is the package of commands to manage files (dir doesnt count dont question me)
 ## mkfile (filename)
