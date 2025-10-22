@@ -1,3 +1,6 @@
+# v1.2.4 changelog
+* added fontsize command
+
 # v1.2.2 changelog
 * added rfdlist command
 
