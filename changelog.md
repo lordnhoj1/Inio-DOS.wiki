@@ -1,3 +1,6 @@
+# v1.3 changelog
+* added minio language, more to come
+
 # v1.2.4 changelog
 * added fontsize command
 
