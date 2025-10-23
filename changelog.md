@@ -1,3 +1,6 @@
+# v1.3.1 changelog
+* added new minio commands
+
 # v1.3 changelog
 * added minio language, more to come
 
