@@ -1,3 +1,6 @@
+v 1.4 or 1.4.1 something like that
+* cough cough minio command cough cough backend optimizations
+
 # v1.3.1 changelog
 * added new minio commands
 
