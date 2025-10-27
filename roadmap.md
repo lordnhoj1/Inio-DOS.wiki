@@ -1,7 +1,7 @@
 # down here are some features im working on adding:
 * .rsm lang
 * .hdql lang
-* .min lang
+* .min lang (stable releases exist
 * update manager
 
 
