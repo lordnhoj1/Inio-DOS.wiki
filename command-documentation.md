@@ -10,7 +10,7 @@ displays all file extensions and how they are used within the OS
 displays your current version, build name (build name is slightly defunct), and connected drivers
 
 ## config
-allows you to configure your operating system. currently only asks how many drivers you have connected. although this information is only used in specs, im planning to add some safeguards to stop you from accidentally bricking the system by running cd 4 with 3 drives connected.
+THIS COMMAND HAS BEEN REMOVED!!! PLEASE RUN rfdinstall easyconfig.exe AND loadfile easyconfig.exe IF YOU ARE WANTING TO CONFIGURE YOUR DEVICE
 
 ## dir
 displays all files in the current directory. sadly lf3x doesnt support directories but im hoping theyll add them soon.
