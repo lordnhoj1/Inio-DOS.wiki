@@ -25,7 +25,8 @@ takes in 1 argument. this sets which index anything written in memory should be 
 
 code snippet:
 
-```memset
+```
+memset
 memstep*1* though comments do not exist, this wont be passed to the "interpreter" since the function only calls for 1 argument.```
 
 ### mem
@@ -33,7 +34,8 @@ takes in 1 argument which is what will be stored at the selected index.
 
 code snippet:
 
-```memset
+```
+memset
 memstep*1
 mem*hello world* i forgot to add from... support to memory this should be fixed later```
 
