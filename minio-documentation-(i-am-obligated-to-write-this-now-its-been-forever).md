@@ -25,17 +25,17 @@ takes in 1 argument. this sets which index anything written in memory should be 
 
 code snippet:
 
-`memset
-memstep*1* though comments do not exist, this wont be passed to the "interpreter" since the function only calls for 1 argument.`
+```memset
+memstep*1* though comments do not exist, this wont be passed to the "interpreter" since the function only calls for 1 argument.```
 
 ### mem
 takes in 1 argument which is what will be stored at the selected index.
 
 code snippet:
 
-`memset
+```memset
 memstep*1
-mem*hello world* i forgot to add from... support to memory this should be fixed later`
+mem*hello world* i forgot to add from... support to memory this should be fixed later```
 
 ## file
 file stuff
@@ -44,39 +44,47 @@ takes in 1 argument. this argument is the name of the file to create.
 
 code snippet:
 
-`memset
-new*helloworld.txt`
+```
+memset
+new*helloworld.txt
+```
 
 ### enter
 takes in 1 argument which is the name of the file to enter. basically, this selects a file that ALREADY EXISTS and enters it for editing.
 
 code snippet:
 
-`memset
+```
+memset
 new*helloworld.txt
-enter*helloworld.txt`
+enter*helloworld.txt
+```
 
 ### type
 takes in 1 argument which is what to type in the file. this literally just adds contents. it works exactly like the built in text editor where you can type however much you want, and it wont save until you tell it to.
 
 code snippet:
 
-`memset
+```
+memset
 new*log.txt
 enter*log.txt
-type*program ran successfully* please note how we aren't saving this yet`
+type*program ran successfully* please note how we aren't saving this yet
+```
 
 ### finish
 takes no arguments. saves whatever you typed in ... file to the entered file.
 
 code snippet:
 
-`memset
+```
+memset
 new*log.txt
 enter*log.txt
 type*program ran successfully
 type*finished typing
-finish*this saves program ran successfully\nfinished typing to log.txt`
+finish*this saves program ran successfully\nfinished typing to log.txt
+```
 
 ## console stuff & from...
 i forgot to add from... to mem command this will be fixed later
