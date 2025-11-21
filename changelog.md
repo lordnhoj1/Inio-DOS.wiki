@@ -1,3 +1,8 @@
+# v1.5 changelog
+* redid some internal logic for checking system files
+* added 2 new file extensions for the next major update
+* added from... support to minio and added (hopefully) working variables to minio
+
 # v 1.4 or 1.4.1 something like that
 * cough cough minio command cough cough backend optimizations
 
