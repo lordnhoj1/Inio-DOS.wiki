@@ -1,5 +1,7 @@
 minio is a language i made mostly to automate the creation of files within inio. the name is macro + inio (courtesy to lw_vm for the name). unlike many other languages it lacks a lexer and parser making it either very unstable or very hard to work with. i plan to change this later
 
+sorry about the code snippets being all one line i dont know how to use github wiki
+
 # not documentation
 ## fun minio rules
 unless you are passing an argument, use the * symbol as space (i.e. log*hello world). without the * symbol, the program will break
