@@ -1,3 +1,9 @@
+# v1.6 changelog
+* killed rfd service
+* brought back rfd service
+* redid github repo
+* inio SERVER partial release
+
 # v1.5 changelog
 * redid some internal logic for checking system files
 * added 2 new file extensions for the next major update
