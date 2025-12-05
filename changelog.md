@@ -1,3 +1,8 @@
+# v1.7 changelog
+i promise i did not forget to log 2 versions but just ignore it
+
+* added custom commands
+
 # v1.6 changelog
 * killed rfd service
 * brought back rfd service
