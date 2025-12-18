@@ -10,9 +10,9 @@ unless you are passing an argument, use the * symbol as space (i.e. log*hello wo
 to comment, place a * after your line and add whatever. you MUST and i repeat MUST MUST MUST MUST MUST fill all the arguments for a comment to work THIS DOES NOT WORK WITHOUT A LINE OF CODE it leeches off of a line
 
 snippet:
-
+```
 memset* sets the memory what did you expect
-
+```
 # documentation
 ## memory
 i love memory
