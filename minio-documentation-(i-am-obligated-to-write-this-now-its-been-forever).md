@@ -13,6 +13,23 @@ snippet:
 ```
 memset* sets the memory what did you expect
 ```
+
+### interpreter
+in the inio home operating system, there is a built in minio interpreter. it will have all the features listed below. the documentation was built around the interpreter so its the most up to date
+
+### compiler
+the inio compiler (transpiler) which will soon be released on rfdservice. there are a few differences between compiler and interpreter.
+
+**include**
+include is used to add specific library to your file. right now i do not know ALL the libraries that will be included in the minio compiler, but here is one.
+
+snippet:
+```
+include*memlib
+memset
+mem*hello world
+``` 
+
 # documentation
 ## memory
 i love memory
